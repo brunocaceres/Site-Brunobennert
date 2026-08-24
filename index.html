@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia de Picaretas do Minecraft</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #121212;
+            color: #ffffff;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        h1 {
+            color: #55FF55;
+            margin-bottom: 10px;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background-color: #1e1e1e;
+            border-radius: 8px;
+            padding: 20px;
+            border-left: 5px solid #888;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+
+        /* Cores temáticas para cada tipo */
+        .madeira { border-color: #8B4513; }
+        .pedra { border-color: #808080; }
+        .ferro { border-color: #D3D3D3; }
+        .ouro { border-color: #FFD700; }
+        .diamante { border-color: #00FFFF; }
+        .netherita { border-color: #4A3B32; }
+
+        .card h2 {
+            margin-top: 0;
+        }
+
+        .madeira h2 { color: #A0522D; }
+        .pedra h2 { color: #A9A9A9; }
+        .ferro h2 { color: #E0E0E0; }
+        .ouro h2 { color: #FFD700; }
+        .diamante h2 { color: #00FFFF; }
+        .netherita h2 { color: #8B5A2B; }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        li {
+            margin-bottom: 8px;
+            font-size: 0.95em;
+        }
+
+        strong {
+            color: #ddd;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Picaretas do Minecraft</h1>
+        <p>Confira os atributos e durabilidade de cada ferramenta de mineração.</p>
+    </header>
+
+    <div class="grid-container">
+
+        <!-- Picareta de Madeira -->
+        <div class="card madeira">
+            <h2>Picareta de Madeira</h2>
+            <ul>
+                <li><strong>Durabilidade:</strong> 59 usos</li>
+                <li><strong>Minérios que minera:</strong> Pedra, Carvão</li>
+                <li><strong>Uso recomendado:</strong> Apenas o início do jogo para conseguir pedra.</li>
+            </ul>
+        </div>
+
+        <!-- Picareta de Pedra -->
+        <div class="card pedra">
+            <h2>Picareta de Pedra</h2>
+            <ul>
+                <li><strong>Durabilidade:</strong> 131 usos</li>
+                <li><strong>Minérios que minera:</strong> Ferro, Cobre, Lápis-Lázuli</li>
+                <li><strong>Uso recomendado:</strong> Mineração básica inicial.</li>
+            </ul>
+        </div>
+
+        <!-- Picareta de Ferro -->
+        <div class="card ferro">
+            <h2>Picareta de Ferro</h2>
+            <ul>
+                <li><strong>Durabilidade:</strong> 250 usos</li>
+                <li><strong>Minérios que minera:</strong> Ouro, Diamante, Redstone, Esmeralda</li>
+                <li><strong>Uso recomendado:</strong> Essencial para progredir no jogo.</li>
+            </ul>
+        </div>
+
+        <!-- Picareta de Ouro -->
+        <div class="card ouro">
+            <h2>Picareta de Ouro</h2>
+            <ul>
+                <li><strong>Durabilidade:</strong> 32 usos</li>
+                <li><strong>Minérios que minera:</strong> Apenas os básicos (como a de madeira)</li>
+                <li><strong>Uso recomendado:</strong> É a mais rápida do jogo, mas quebra muito rápido.</li>
+            </ul>
+        </div>
+
+        <!-- Picareta de Diamante -->
+        <div class="card diamante">
+            <h2>Picareta de Diamante</h2>
+            <ul>
+                <li><strong>Durabilidade:</strong> 1561 usos</li>
+                <li><strong>Minérios que minera:</strong> Obsidiana, Detritos Anพetigos (Netherite) e todos os outros</li>
+                <li><strong>Uso recomendado:</strong> Mineração pesada e exploração avançada.</li>
+            </ul>
+        </div>
+
+        <!-- Picareta de Netherita -->
+        <div class="card netherita">
+            <h2>Picareta de Netherita</h2>
+            <ul>
+                <li><strong>Durabilidade:</strong> 2031 usos</li>
+                <li><strong>Minérios que minera:</strong> Todos os blocos mineráveis do jogo</li>
+                <li><strong>Uso recomendado:</strong> A melhor ferramenta do jogo, resistente ao fogo/lava.</li>
+            </ul>
+        </div>
+
+    </div>
+
+</body>
+</html>
