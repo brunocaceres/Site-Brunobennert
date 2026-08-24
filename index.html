@@ -18,6 +18,12 @@
             padding: 20px 0;
         }
 
+        .logo-minecraft {
+            max-width: 250px;
+            height: auto;
+            margin-bottom: 15px;
+        }
+
         h1 {
             color: #55FF55;
             margin-bottom: 10px;
@@ -25,7 +31,7 @@
 
         .grid-container {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
             gap: 20px;
             max-width: 1200px;
             margin: 0 auto;
@@ -37,6 +43,25 @@
             padding: 20px;
             border-left: 5px solid #888;
             box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+            position: relative;
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .card-header h2 {
+            margin: 0;
+        }
+
+        .item-icon {
+            width: 48px;
+            height: 48px;
+            object-fit: contain;
+            image-rendering: pixelated;
         }
 
         /* Cores temáticas para cada tipo */
@@ -46,10 +71,6 @@
         .ouro { border-color: #FFD700; }
         .diamante { border-color: #00FFFF; }
         .netherita { border-color: #4A3B32; }
-
-        .card h2 {
-            margin-top: 0;
-        }
 
         .madeira h2 { color: #A0522D; }
         .pedra h2 { color: #A9A9A9; }
@@ -61,6 +82,7 @@
         ul {
             list-style-type: none;
             padding: 0;
+            margin: 0;
         }
 
         li {
@@ -76,6 +98,7 @@
 <body>
 
     <header>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2d/Minecraft_official_logo.png" alt="Minecraft Logo" class="logo-minecraft">
         <h1>Picaretas do Minecraft</h1>
         <p>Confira os atributos e durabilidade de cada ferramenta de mineração.</p>
     </header>
@@ -84,7 +107,10 @@
 
         <!-- Picareta de Madeira -->
         <div class="card madeira">
-            <h2>Picareta de Madeira</h2>
+            <div class="card-header">
+                <h2>Picareta de Madeira</h2>
+                <img src="picaretas.png" alt="Picareta de Madeira" class="item-icon">
+            </div>
             <ul>
                 <li><strong>Durabilidade:</strong> 59 usos</li>
                 <li><strong>Minérios que minera:</strong> Pedra, Carvão</li>
@@ -94,7 +120,10 @@
 
         <!-- Picareta de Pedra -->
         <div class="card pedra">
-            <h2>Picareta de Pedra</h2>
+            <div class="card-header">
+                <h2>Picareta de Pedra</h2>
+                <img src="picaretas.png" alt="Picareta de Pedra" class="item-icon">
+            </div>
             <ul>
                 <li><strong>Durabilidade:</strong> 131 usos</li>
                 <li><strong>Minérios que minera:</strong> Ferro, Cobre, Lápis-Lázuli</li>
@@ -104,7 +133,10 @@
 
         <!-- Picareta de Ferro -->
         <div class="card ferro">
-            <h2>Picareta de Ferro</h2>
+            <div class="card-header">
+                <h2>Picareta de Ferro</h2>
+                <img src="picaretas.png" alt="Picareta de Ferro" class="item-icon">
+            </div>
             <ul>
                 <li><strong>Durabilidade:</strong> 250 usos</li>
                 <li><strong>Minérios que minera:</strong> Ouro, Diamante, Redstone, Esmeralda</li>
@@ -114,7 +146,10 @@
 
         <!-- Picareta de Ouro -->
         <div class="card ouro">
-            <h2>Picareta de Ouro</h2>
+            <div class="card-header">
+                <h2>Picareta de Ouro</h2>
+                <img src="picaretas.png" alt="Picareta de Ouro" class="item-icon">
+            </div>
             <ul>
                 <li><strong>Durabilidade:</strong> 32 usos</li>
                 <li><strong>Minérios que minera:</strong> Apenas os básicos (como a de madeira)</li>
@@ -124,17 +159,23 @@
 
         <!-- Picareta de Diamante -->
         <div class="card diamante">
-            <h2>Picareta de Diamante</h2>
+            <div class="card-header">
+                <h2>Picareta de Diamante</h2>
+                <img src="picaretas.png" alt="Picareta de Diamante" class="item-icon">
+            </div>
             <ul>
                 <li><strong>Durabilidade:</strong> 1561 usos</li>
-                <li><strong>Minérios que minera:</strong> Obsidiana, Detritos Anพetigos (Netherite) e todos os outros</li>
+                <li><strong>Minérios que minera:</strong> Obsidiana, Detritos Antigos (Netherite) e todos os outros</li>
                 <li><strong>Uso recomendado:</strong> Mineração pesada e exploração avançada.</li>
             </ul>
         </div>
 
         <!-- Picareta de Netherita -->
         <div class="card netherita">
-            <h2>Picareta de Netherita</h2>
+            <div class="card-header">
+                <h2>Picareta de Netherita</h2>
+                <img src="picaretas.png" alt="Picareta de Netherita" class="item-icon">
+            </div>
             <ul>
                 <li><strong>Durabilidade:</strong> 2031 usos</li>
                 <li><strong>Minérios que minera:</strong> Todos os blocos mineráveis do jogo</li>
